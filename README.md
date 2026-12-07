@@ -234,21 +234,3 @@ Honestly though, after reading it, I realized I'd prefer building things rather 
 <a href="https://github.com/GeiserX/OwnGenome"><img src="https://img.shields.io/badge/OwnGenome-★_35-F6CB36?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDIxLjJDNi4yIDE2LjYgMi41IDEzLjMgMi41IDguOSAyLjUgNiA0LjcgMy44IDcuNCAzLjhjMS45IDAgMy42IDEgNC42IDIuNiAxLTEuNiAyLjctMi42IDQuNi0yLjYgMi43IDAgNC45IDIuMiA0LjkgNS4xIDAgNC40LTMuNyA3LjctOS41IDEyLjN6IiBmaWxsPSJ3aGl0ZSIvPjxwYXRoIGQ9Ik00LjUgMTEuNWg0bDEuNS0zIDIuNSA2IDEuOC00aDUuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQ0Y5NTcyIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B&logoColor=white&labelColor=CF9572" alt="OwnGenome"></a>
 <a href="https://github.com/GeiserX/OwnHealth"><img src="https://img.shields.io/badge/OwnHealth-★_6-D7A16A?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDIxLjJDNi4yIDE2LjYgMi41IDEzLjMgMi41IDguOSAyLjUgNiA0LjcgMy44IDcuNCAzLjhjMS45IDAgMy42IDEgNC42IDIuNiAxLTEuNiAyLjctMi42IDQuNi0yLjYgMi43IDAgNC45IDIuMiA0LjkgNS4xIDAgNC40LTMuNyA3LjctOS41IDEyLjN6IiBmaWxsPSJ3aGl0ZSIvPjxwYXRoIGQ9Ik00LjUgMTEuNWg0bDEuNS0zIDIuNSA2IDEuOC00aDUuMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQ0Y5NTcyIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B&logoColor=white&labelColor=CF9572" alt="OwnHealth"></a>
 </p>
-
-## Support this project
-
-**Disclosure.** The hosting links below are affiliate links: if you sign up through them, the maintainer earns a
-commission at no extra cost to you.
-
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan.
-- [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit.
-
-See all affiliate offers and ways to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-
-[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware
-you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that
-also support these projects.
-
-A star on GitHub helps other people find the project. You can also back the work on
-[GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or
-[Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
