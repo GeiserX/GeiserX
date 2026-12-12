@@ -71,6 +71,7 @@ Honestly though, after reading it, I realized I'd prefer building things rather 
 <a href="https://github.com/GeiserX/telegram-archive-mcp"><img src="https://img.shields.io/badge/telegram--archive--mcp-★_16-8F9B81?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="telegram-archive-mcp"></a>
 <a href="https://github.com/GeiserX/IBKR-Telegram"><img src="https://img.shields.io/badge/IBKR--Telegram-★_5-2F5F99?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="IBKR-Telegram"></a>
 <a href="https://github.com/GeiserX/TG-Archive-iOS"><img src="https://img.shields.io/badge/TG--Archive--iOS-★_3-1A529B?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="TG-Archive-iOS"></a>
+<a href="https://github.com/GeiserX/TG-Archive-Android"><img src="https://img.shields.io/badge/TG--Archive--Android-★_0-1A529B?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="TG-Archive-Android"></a>
 <a href="https://github.com/GeiserX/telegram-delay-channel-cloner"><img src="docs/images/badges/telegram-delay-channel-cloner.svg" alt="telegram-delay-channel-cloner (archived)"></a>
 <a href="https://github.com/GeiserX/n8n-nodes-telegram-archive"><img src="docs/images/badges/n8n-nodes-telegram-archive.svg" alt="n8n-nodes-telegram-archive (archived)"></a>
 <br/>

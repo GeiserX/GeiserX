@@ -329,7 +329,7 @@ jobs:
               if name in ("hark-viewer", "telegram-slskd-local-bot", "akou",
                           "akou-companion", "audio-transcode-watcher", "slskd-transform", "Sanitune"):
                   return "Audio"
-              if name in ("Telegram-Archive", "TG-Archive-iOS", "paperless-telegram-bot", "IBKR-Telegram",
+              if name in ("Telegram-Archive", "TG-Archive-iOS", "TG-Archive-Android", "paperless-telegram-bot", "IBKR-Telegram",
                           "telegram-delay-channel-cloner"):
                   return "Telegram"
               if name in ("unsent", "mcp-upgrade"):
