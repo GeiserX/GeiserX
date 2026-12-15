@@ -330,7 +330,7 @@ jobs:
                           "akou-companion", "audio-transcode-watcher", "slskd-transform", "Sanitune"):
                   return "Audio"
               if name in ("Archive-TG", "Archive-TG-iOS", "Archive-TG-Android", "paperless-telegram-bot", "IBKR-Telegram",
-                          "telegram-delay-channel-cloner"):
+                          "telegram-delay-channel-cloner", "n8n-nodes-telegram-archive"):
                   return "Telegram"
               if name in ("unsent", "mcp-upgrade"):
                   return "CLI"
