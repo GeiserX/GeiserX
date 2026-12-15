@@ -265,8 +265,8 @@ jobs:
 
           # ── Routing: repo → group ──────────────────────────────────────
           # An n8n node, a Home Assistant integration or an MCP server for one of our own repos
-          # goes in that project's row (n8n-nodes-way-cms with Way-CMS, telegram-archive-mcp with
-          # Telegram-Archive). MCP servers for other software stay in the MCP row.
+          # goes in that project's row (n8n-nodes-way-cms with Way-CMS, archive-tg-mcp with
+          # Archive-TG). MCP servers for other software stay in the MCP row.
           PROJECTS = {r["name"].lower(): r for r in repos}
 
           def project_of(name):
@@ -329,7 +329,7 @@ jobs:
               if name in ("hark-viewer", "telegram-slskd-local-bot", "akou",
                           "akou-companion", "audio-transcode-watcher", "slskd-transform", "Sanitune"):
                   return "Audio"
-              if name in ("Telegram-Archive", "TG-Archive-iOS", "TG-Archive-Android", "paperless-telegram-bot", "IBKR-Telegram",
+              if name in ("Archive-TG", "Archive-TG-iOS", "Archive-TG-Android", "paperless-telegram-bot", "IBKR-Telegram",
                           "telegram-delay-channel-cloner"):
                   return "Telegram"
               if name in ("unsent", "mcp-upgrade"):
