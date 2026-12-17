@@ -43,7 +43,8 @@ Honestly though, after reading it, I realized I'd prefer building things rather 
   <br/>
   <a href="https://www.credly.com/badges/5b013852-5840-4003-8d88-f57046f0f867"><img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" alt="AWS Solutions Architect Associate"></a>&nbsp;&nbsp;
   <a href="https://drive.google.com/file/d/1dW75WIMym5hbxSGHXmK0RmP2Mu4m_RD3/view"><img src="docs/images/badge-huawei-hcna.png" width="150" alt="Huawei HCNA Routing & Switching"></a>&nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/816320ad-ed15-41a1-98f7-f4d134ff9a44/public_url"><img src="https://images.credly.com/size/340x340/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="150" alt="AWS Solutions Architect Professional"></a>
+  <a href="https://www.credly.com/badges/816320ad-ed15-41a1-98f7-f4d134ff9a44/public_url"><img src="https://images.credly.com/size/340x340/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="150" alt="AWS Solutions Architect Professional"></a>&nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/bfa1c03d-9974-4551-961f-a0b4f5352c03/public_url"><img src="https://images.credly.com/size/340x340/images/130584f4-c677-46e9-bd8d-d8cd8625edfe/blob" width="150" alt="GitHub Strategic Partner FY27"></a>
 </p>
 
 ## Projects
