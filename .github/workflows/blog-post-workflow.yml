@@ -13,6 +13,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: gautamkrishnar/blog-post-workflow@v1
+      - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           feed_list: "https://geiser.cloud/feed/"

@@ -329,7 +329,8 @@ jobs:
               if name in ("hark-viewer", "telegram-slskd-local-bot", "akou",
                           "akou-companion", "audio-transcode-watcher", "slskd-transform", "Sanitune"):
                   return "Audio"
-              if name in ("Archive-TG", "Archive-TG-iOS", "Archive-TG-Android", "paperless-telegram-bot", "IBKR-Telegram",
+              if name in ("Archive-TG", "Archive-TG-iOS", "Archive-TG-Android", "TG-Archive-iOS", "TG-Archive-Android",
+                          "paperless-telegram-bot", "IBKR-Telegram",
                           "telegram-delay-channel-cloner", "n8n-nodes-telegram-archive"):
                   return "Telegram"
               if name in ("unsent", "mcp-upgrade"):
@@ -557,7 +558,7 @@ jobs:
           else:
               print("No changes needed")
 
-      - uses: peter-evans/create-pull-request@v8
+      - uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         id: create-pr
         with:
           commit-message: "Update star badges"
