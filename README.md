@@ -69,7 +69,7 @@ Honestly though, after reading it, I realized I'd prefer building things rather 
 <br/>
 <a href="https://github.com/GeiserX/Archive-TG"><img src="https://img.shields.io/badge/Archive--TG-★_274-FED706?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="Archive-TG"></a>
 <a href="https://github.com/GeiserX/paperless-telegram-bot"><img src="https://img.shields.io/badge/paperless--telegram--bot-★_18-9BA17D?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="paperless-telegram-bot"></a>
-<a href="https://github.com/GeiserX/archive-tg-mcp"><img src="https://img.shields.io/badge/archive--tg--mcp-★_17-959E7F?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="archive-tg-mcp"></a>
+<a href="https://github.com/GeiserX/Archive-TG-MCP"><img src="https://img.shields.io/badge/Archive--TG--MCP-★_17-959E7F?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="Archive-TG-MCP"></a>
 <a href="https://github.com/GeiserX/IBKR-Telegram"><img src="https://img.shields.io/badge/IBKR--Telegram-★_5-2F5F99?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="IBKR-Telegram"></a>
 <a href="https://github.com/GeiserX/Archive-TG-iOS"><img src="https://img.shields.io/badge/Archive--TG--iOS-★_3-1A529B?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="Archive-TG-iOS"></a>
 <a href="https://github.com/GeiserX/Archive-TG-Android"><img src="https://img.shields.io/badge/Archive--TG--Android-★_1-06489C?style=flat-square&logo=telegram&logoColor=white&labelColor=06489C" alt="Archive-TG-Android"></a>
