@@ -266,7 +266,7 @@ jobs:
 
           # ── Routing: repo → group ──────────────────────────────────────
           # An n8n node, a Home Assistant integration or an MCP server for one of our own repos
-          # goes in that project's row (n8n-nodes-way-cms with Way-CMS, archive-tg-mcp with
+          # goes in that project's row (n8n-nodes-way-cms with Way-CMS, Archive-TG-MCP with
           # Archive-TG). MCP servers for other software stay in the MCP row.
           PROJECTS = {r["name"].lower(): r for r in repos}
 
