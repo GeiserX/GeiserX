@@ -178,7 +178,7 @@ Honestly though, after reading it, I realized I'd prefer building things rather 
 <a href="https://github.com/GeiserX/spinnaker-mcp"><img src="https://img.shields.io/badge/spinnaker--mcp-★_5-9674E6?style=flat-square&logo=modelcontextprotocol&logoColor=white&labelColor=8B5CF6" alt="spinnaker-mcp"></a>
 <a href="https://github.com/GeiserX/atlassian-browser-mcp"><img src="https://img.shields.io/badge/atlassian--browser--mcp-★_4-936DEB?style=flat-square&logo=modelcontextprotocol&logoColor=white&labelColor=8B5CF6" alt="atlassian-browser-mcp"></a>
 <br/>
-<a href="https://github.com/GeiserX/sstack"><img src="https://img.shields.io/badge/sstack-★_6-3B5543?style=flat-square&logo=markdown&logoColor=white&labelColor=0F3B3D" alt="sstack"></a>
+<a href="https://github.com/GeiserX/sstack"><img src="https://img.shields.io/badge/sstack-★_7-455C44?style=flat-square&logo=markdown&logoColor=white&labelColor=0F3B3D" alt="sstack"></a>
 <br/>
 <a href="https://github.com/GeiserX/cc-aws-keepalive"><img src="https://img.shields.io/badge/cc--aws--keepalive-★_1-D97757?style=flat-square&logo=claude&logoColor=white&labelColor=D97757" alt="cc-aws-keepalive"></a>
 <a href="https://github.com/GeiserX/cc-agents-md"><img src="docs/images/badges/cc-agents-md.svg" alt="cc-agents-md (archived)"></a>
